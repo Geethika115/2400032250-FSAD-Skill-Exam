@@ -1,0 +1,5 @@
+{
+  "name": "Java Hibernate Exam Project",
+  "description": "A Maven Hibernate project to perform operations on a Product entity class.",
+  "requestFramePermissions": []
+}
